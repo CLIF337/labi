@@ -1,0 +1,8 @@
+C:\Users\Aleksandr\source\repos\4kasd\4kasd\bin\Debug\4kasd.exe.config
+C:\Users\Aleksandr\source\repos\4kasd\4kasd\bin\Debug\4kasd.exe
+C:\Users\Aleksandr\source\repos\4kasd\4kasd\bin\Debug\4kasd.pdb
+C:\Users\Aleksandr\source\repos\4kasd\4kasd\obj\Debug\4kasd.csproj.AssemblyReference.cache
+C:\Users\Aleksandr\source\repos\4kasd\4kasd\obj\Debug\4kasd.csproj.CoreCompileInputs.cache
+C:\Users\Aleksandr\source\repos\4kasd\4kasd\obj\Debug\4kasd.exe
+C:\Users\Aleksandr\source\repos\4kasd\4kasd\obj\Debug\4kasd.pdb
+C:\Users\Aleksandr\source\repos\4kasd\4kasd\obj\Debug\4kasd.exe.config
