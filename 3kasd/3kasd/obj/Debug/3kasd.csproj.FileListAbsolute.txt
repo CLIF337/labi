@@ -1,0 +1,8 @@
+C:\Users\Aleksandr\source\repos\3kasd\3kasd\obj\Debug\3kasd.csproj.AssemblyReference.cache
+C:\Users\Aleksandr\source\repos\3kasd\3kasd\obj\Debug\3kasd.csproj.CoreCompileInputs.cache
+C:\Users\Aleksandr\source\repos\3kasd\3kasd\bin\Debug\3kasd.exe.config
+C:\Users\Aleksandr\source\repos\3kasd\3kasd\bin\Debug\3kasd.exe
+C:\Users\Aleksandr\source\repos\3kasd\3kasd\bin\Debug\3kasd.pdb
+C:\Users\Aleksandr\source\repos\3kasd\3kasd\obj\Debug\3kasd.exe
+C:\Users\Aleksandr\source\repos\3kasd\3kasd\obj\Debug\3kasd.pdb
+C:\Users\Aleksandr\source\repos\3kasd\3kasd\obj\Debug\3kasd.exe.config
