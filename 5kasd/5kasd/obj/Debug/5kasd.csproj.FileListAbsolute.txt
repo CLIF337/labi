@@ -1,0 +1,7 @@
+C:\Users\Aleksandr\source\repos\5kasd\5kasd\bin\Debug\5kasd.exe.config
+C:\Users\Aleksandr\source\repos\5kasd\5kasd\bin\Debug\5kasd.exe
+C:\Users\Aleksandr\source\repos\5kasd\5kasd\bin\Debug\5kasd.pdb
+C:\Users\Aleksandr\source\repos\5kasd\5kasd\obj\Debug\5kasd.csproj.AssemblyReference.cache
+C:\Users\Aleksandr\source\repos\5kasd\5kasd\obj\Debug\5kasd.csproj.CoreCompileInputs.cache
+C:\Users\Aleksandr\source\repos\5kasd\5kasd\obj\Debug\5kasd.exe
+C:\Users\Aleksandr\source\repos\5kasd\5kasd\obj\Debug\5kasd.pdb
